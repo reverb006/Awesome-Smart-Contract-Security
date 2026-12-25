@@ -203,6 +203,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Defi Hack](https://www.defihack.xyz/)  
 * [Gacha Lab (BSC Testnet)](https://gachalab.inspex.co/)
 * [Damn Vulnerable DeFi](https://www.damnvulnerabledefi.xyz/)
+* [Rug Me Hard](https://reverb006.github.io/Rug-Me-Hard/)
 # Talks
   
 
